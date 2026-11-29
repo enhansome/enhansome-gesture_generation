@@ -1230,7 +1230,7 @@
                 "open_issues": 10,
                 "owner": "PeizhuoLi",
                 "repo": "ganimator",
-                "stars": 414,
+                "stars": 413,
                 "topics": [
                   "character-animation",
                   "computer-animation",
@@ -1927,7 +1927,7 @@
                 "open_issues": 360,
                 "owner": "CMU-Perceptual-Computing-Lab",
                 "repo": "openpose",
-                "stars": 34621,
+                "stars": 34620,
                 "topics": [
                   "caffe",
                   "computer-vision",
@@ -2011,7 +2011,7 @@
                 "open_issues": 340,
                 "owner": "open-mmlab",
                 "repo": "mmpose",
-                "stars": 8086,
+                "stars": 8089,
                 "topics": [
                   "animal-pose-estimation",
                   "benchmark",
@@ -2491,7 +2491,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:05:30.695Z",
+    "last_updated": "2026-11-29T00:45:02.662Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Gesture Generation",
