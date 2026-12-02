@@ -303,7 +303,7 @@
                 "open_issues": 63,
                 "owner": "haiyangliu0",
                 "repo": "character-policy",
-                "stars": 1322,
+                "stars": 1323,
                 "topics": [
                   "3d-human-motion",
                   "audio-driven-animation",
@@ -1796,7 +1796,7 @@
             "open_issues": 3,
             "owner": "facebookresearch",
             "repo": "TalkingWithHands32M",
-            "stars": 99,
+            "stars": 100,
             "topics": []
           },
           "first_seen": "2026-08-29T02:21:37.604Z"
@@ -1927,7 +1927,7 @@
                 "open_issues": 360,
                 "owner": "CMU-Perceptual-Computing-Lab",
                 "repo": "openpose",
-                "stars": 34624,
+                "stars": 34630,
                 "topics": [
                   "caffe",
                   "computer-vision",
@@ -2011,7 +2011,7 @@
                 "open_issues": 340,
                 "owner": "open-mmlab",
                 "repo": "mmpose",
-                "stars": 8101,
+                "stars": 8104,
                 "topics": [
                   "animal-pose-estimation",
                   "benchmark",
@@ -2491,7 +2491,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:01:30.298Z",
+    "last_updated": "2026-12-02T15:42:31.493Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Gesture Generation",
